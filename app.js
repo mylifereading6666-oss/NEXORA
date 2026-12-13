@@ -6,7 +6,8 @@ const calculatorGroups=[
 {id:'math',title:'数学・科学',desc:'数式や方程式などの数学計算。',items:[['math','数学・科学計算','数学関数や二次方程式を計算。'],['fraction','分数計算','分数の四則演算と約分結果を確認。'],['basic','数式電卓','括弧を含む数式を入力して計算。']]},
 {id:'units',title:'単位・変換',desc:'異なる単位を相互に換算。',items:[['unit','単位換算','長さ・重さ・面積・体積・温度の換算。']]},
 {id:'data',title:'統計・データ',desc:'入力した数値データの特徴を集計。',items:[['stats','統計計算','平均・中央値・最頻値・分散・標準偏差。']]},
-{id:'calendar',title:'日付・時間',desc:'日付の間隔や期間を確認。',items:[['date','日付・日数計算','開始日と終了日の経過日数を計算。']]}
+{id:'calendar',title:'日付・時間',desc:'日付の間隔や期間を確認。',items:[['date','日付・日数計算','開始日と終了日の経過日数を計算。']]},
+{id:'advanced',title:'高度な数学・科学',desc:'グラフ、数値解析、行列、確率、物理・化学。',items:[['advanced','高度な計算ラボ','2D/3Dグラフ、微積分、行列・ベクトル、確率、物理・化学。']]}
 ];
 const toolDescriptions=Object.fromEntries(calculatorGroups.flatMap(g=>g.items.map(x=>[x[0],x[2]])));
 const toolTitles={basic:'電卓',fraction:'分数計算',loan:'ローン返済シミュレーション',interest:'割合・利息計算',tax:'消費税計算',math:'数学・科学計算',unit:'単位換算',stats:'統計計算',date:'日付・日数計算',advanced:'高度な計算ラボ'};
