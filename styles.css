@@ -43,3 +43,22 @@
 .subtle-rule{border:0;border-top:1px solid var(--line);margin:22px 0}
 
 #adv-regression .form-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+
+/* Mobile navigation: prevent header items from being squeezed into vertical text */
+.nav{flex-shrink:0;align-items:center}
+.brand{flex-shrink:0;white-space:nowrap}
+.mobile-page-links{display:none}
+@media(max-width:760px){
+  .topbar>.shell{gap:10px;min-width:0}
+  .nav{margin-left:auto}
+  .nav button:not(#menuToggle){display:none}
+  .nav #menuToggle{white-space:nowrap;padding:9px 12px;font-size:.9rem}
+  .mobile-page-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-bottom:14px}
+  .mobile-page-links button{min-width:0;padding:10px 5px;border:1px solid var(--line);border-radius:10px;background:#ffffff08;color:var(--text);font-size:.85rem}
+  .mobile-page-links button:hover{background:#ffffff14}
+  .site-menu{top:74px;right:10px;left:10px;width:auto;max-height:calc(100dvh - 88px);overflow-y:auto}
+}
+@media(max-width:390px){
+  .brand{gap:8px;font-size:.9rem;letter-spacing:.08em}
+  .brandmark{width:32px;height:32px}
+}
