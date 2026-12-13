@@ -32,3 +32,12 @@
 .catalog-intro p{color:var(--muted);line-height:1.7}
 @media(max-width:760px){.category-grid{grid-template-columns:1fr}.quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.site-menu{top:74px;right:10px}.tool-page-head{align-items:flex-start;flex-direction:column}}
 @media(max-width:390px){.quick-grid{grid-template-columns:1fr}.nav button{padding:8px 9px;font-size:.78rem}}
+
+.advanced-tabs{display:flex;gap:7px;flex-wrap:wrap;margin:18px 0;border-bottom:1px solid var(--line);padding-bottom:12px}
+.advanced-tabs button{border:1px solid var(--line);border-radius:999px;background:#ffffff08;color:var(--muted);padding:9px 13px;font-size:.84rem}
+.advanced-tabs button.active{background:#263c5c;color:var(--text);border-color:#6f91c7}
+.adv-panel{padding:12px 0}.adv-panel h4{margin:8px 0 14px;font-size:1.08rem}
+.canvas-wrap{margin-top:14px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#0b1321}
+.canvas-wrap canvas{display:block;width:100%;height:auto;max-height:540px}
+.matrix-output{white-space:pre-wrap;overflow:auto;background:#0b1321;padding:14px;border-radius:10px;color:#dce8ff;font-family:ui-monospace,monospace}
+.subtle-rule{border:0;border-top:1px solid var(--line);margin:22px 0}
