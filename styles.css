@@ -62,3 +62,11 @@
   .brand{gap:8px;font-size:.9rem;letter-spacing:.08em}
   .brandmark{width:32px;height:32px}
 }
+
+.selection-toolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:16px 0 8px;padding:12px;border:1px solid var(--line);border-radius:12px;background:#ffffff05}
+.selection-toolbar button:disabled{opacity:.45;cursor:not-allowed}
+.image-card{position:relative}
+.image-select{position:absolute;z-index:2;top:9px;left:9px;padding:6px;border-radius:8px;background:#080d16dd;border:1px solid var(--line)}
+.image-select input{width:19px;height:19px;margin:0;accent-color:var(--accent)}
+.advanced-tabs{overflow-x:auto;flex-wrap:nowrap}
+.advanced-tabs button{white-space:nowrap;flex-shrink:0}
